@@ -1,0 +1,1 @@
+enum DutyDayType { camp, home }
